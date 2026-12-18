@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Jupyter and prototyping
+.ipynb_checkpoints/
+prototyping/
+
+# Project data and generated output
+data/
+output/
+
+# Credentials and browser profiles
+.env
+browser-profile/
+.browser-profile/
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
